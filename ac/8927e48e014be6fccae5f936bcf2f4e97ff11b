@@ -1,0 +1,28 @@
+CHANGELOG.md
+  s_7b431580af99c1::t_bcf49417b5d099 44
+README.md
+  s_7b431580af99c1::t_bcf49417b5d099 24,26
+docs/assets/paper-insights-workflow.prompt.md
+  s_7b431580af99c1::t_639569b7f164c2 12,53
+  s_7b431580af99c1::t_bcf49417b5d099 3-5,7-10,13-52,54
+  s_7b431580af99c1::t_65023192ae37ae 6
+  s_7b431580af99c1::t_505c489541a611 11
+docs/assets/prompts/paper-insights-workflow.en.txt
+  s_7b431580af99c1::t_c4ec5579fa6ef6 1-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ac8927e48e014be6fccae5f936bcf2f4e97ff11b",
+  "prompts": {},
+  "sessions": {
+    "s_7b431580af99c1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23163-6e84-7890-b992-ffcbcca62168",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Florian BRUNIAUX <florian@bruniaux.com>"
+    }
+  }
+}
