@@ -41,6 +41,7 @@ All notable changes to this project are documented here.
 
 ### Changed
 
+- Replaced the main English README infographic with a Gemini-generated ivory, graphite, and orange workflow: explicit human approval/refusal, separate FTS5 rebuilding, source-backed citation outputs, and experimental limits. Preserved the native image, public prompt, version-pinned fact inventory, generation provenance, and existing Mermaid source.
 - README and changelog translated into English, preserving gate status, evidence limits, identifiers, and measurements.
 - Public GitHub publication with the integrated version on `main`; the README retains the experimental status and absence of a public license.
 - The Gate 2 benchmark protocol now points to the already approved D1 through D3 decisions and distinguishes their scope for the current candidate from the 30 outstanding human reviews.

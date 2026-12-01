@@ -1,0 +1,87 @@
+Create ONE finished technical DATA INFOGRAPHIC for Paper Insights, landscape 3:2. English only. This is a public GitHub README poster explaining the implemented workflow, including a real human decision and explicit limits. Produce a single image, not alternative designs.
+
+ART DIRECTION
+Warm ivory paper #F3F0E9, warm white paper cards #FBF9F4, near-black graphite #191B1D, charcoal #292C30, vivid orange #F97316. Strong bold condensed titles resembling Barlow Condensed, readable IBM Plex Sans style body, IBM Plex Mono style technical labels. Thin charcoal borders, modest corner radii, crisp hard offset shadows, airy gutters, subtle paper grain. Small orange industrial brick markers on connectors. Purposeful graphite pencil sketches: source document with magnifier, human reviewing a selection, database with source pages, index rows, search results, bibliography sheet. No robots or brain suggesting AI processing. The only orange-filled main card is STORE. Text on orange is near-black. Other cards remain paper. No blue, teal, purple, neon, gradients, glossy 3D, logos, invented charts or decorations.
+
+COMPOSITION
+A spacious header above six main cards arranged in two rows of three. The first row reads left to right: PREVIEW, YOU DECIDE, STORE. The second row reads right to left: BUILD INDEX at right, SEARCH at center, CITE at left. The step numbers and arrowheads make this forward serpentine path clear. This is an acyclic workflow, never a feedback loop.
+Leave a generous corridor between rows. A small refusal outcome sits in this corridor directly beneath YOU DECIDE. A short downward branch ends at this outcome. The only other connector in the corridor is a straight vertical arrow from STORE into BUILD INDEX, in the right column; these connectors do not intersect.
+Below the main flow, place two wide informational cards side by side, TRACEABLE INPUTS and EXPERIMENTAL. Below them put a separately bordered dashed strip NOT IMPLEMENTED. It has no connectors. End with the source footer.
+Keep all body text readable at 1000 pixels display width, including the bottom strip. Prioritize readable words over sketches. Put sketches only in spare space, never behind text. No construction labels, layout measurements, colour codes, percentages or instructions printed anywhere. No tiny text.
+
+CLOSED VISIBLE TEXT INVENTORY
+Print each of the following quoted strings exactly once, preserving punctuation and spelling. Section descriptions and instructions are not visible copy. No other visible text.
+
+Header eyebrow:
+"PAPER INSIGHTS"
+Large headline, top left:
+"Collect metadata. Search locally. Cite sources."
+Subtitle:
+"A local CLI workflow for scientific literature."
+
+Top left card:
+"01 · PREVIEW"
+"arXiv provider + CLI"
+"Titles, abstracts, identifiers"
+"No corpus writes"
+
+Top center decision card:
+"02 · YOU DECIDE"
+"Review the prepared selection"
+"Approve this exact manifest?"
+
+Top right orange card:
+"03 · STORE"
+"Ingestion service"
+"SQLite catalog + source snapshots"
+"Versioned bibliographic observations"
+
+Small refusal outcome in the corridor under the decision card:
+"No corpus changes"
+
+Lower right card:
+"04 · BUILD INDEX"
+"Explicit CLI rebuild"
+"Titles + abstracts in SQLite FTS5"
+
+Lower center card:
+"05 · SEARCH"
+"Local paper + passage results"
+"Collection filters · no LLM"
+
+Lower left card:
+"06 · CITE"
+"From a stored observation"
+"BibTeX · Markdown · CSL-JSON"
+"Missing fields reported"
+
+Bottom left information card:
+"TRACEABLE INPUTS"
+"Source IDs · retrieval dates · SHA-256"
+"Source snapshots and metadata retained"
+
+Bottom right information card:
+"EXPERIMENTAL"
+"Human relevance review pending"
+"A search miss is not proof of absence"
+
+Separate dashed strip, three lines:
+"NOT IMPLEMENTED"
+"MCP · watchlists · full text · LLM analysis"
+"Author enrichment · federation · critical source review"
+
+Footer:
+"github.com/FlorianBruniaux/paper-insights"
+
+EXACT CONNECTORS
+Exactly six directed arrows, each with a single arrowhead:
+- PREVIEW rightward to YOU DECIDE, unlabelled.
+- YOU DECIDE rightward to STORE, labelled "Yes" exactly once.
+- YOU DECIDE downward to No corpus changes, labelled "No" exactly once. It ends there.
+- STORE downward to BUILD INDEX, unlabelled.
+- BUILD INDEX leftward to SEARCH, unlabelled.
+- SEARCH leftward to CITE, unlabelled.
+The labels "Yes" and "No" are the only visible strings added to the inventory. No other arrows, connectors, loops or lines from the bottom information cards or the dashed strip. No crossing connectors.
+
+FACTUAL SCOPE
+The main flow describes implemented CLI commands on the public project version, not an automatic pipeline. Preview fetches arXiv metadata without corpus mutation. Human approval covers the exact prepared manifest. Ingestion persists source snapshots and versioned metadata. Index rebuilding is an explicit separate operation. Local search indexes titles and abstracts, not PDF full text, and does not call an LLM. Citation rendering reads a stored bibliographic observation rather than generating a citation from a summary. The path from SEARCH to CITE represents the user selecting a result for a separate citation command. The dashed strip contains only unimplemented features. Do not invent benchmark numbers, performance guarantees, scientific-quality scores, PDF acquisition, a web app or available MCP tools. All required facts are supplied here; do not browse. No client names, personal names, private organizations, local filesystem paths, credentials, signatures or watermark. The repository attribution in the footer is intentional and public.

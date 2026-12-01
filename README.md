@@ -21,9 +21,9 @@ Build a local scientific literature corpus with traceable sources. Discover and 
 
 Paper Insights is the scientific literature companion to [YouTube Video Insights](https://github.com/FlorianBruniaux/youtube-video-insights), which covers video transcripts and timestamped evidence. Each project keeps its own corpus and provenance. Cross-corpus federation is planned.
 
-![Paper Insights workflow: preview arXiv metadata, confirm ingestion, preserve the SQLite catalog and source snapshots, index titles and abstracts with FTS5, search papers and passages, and export BibTeX, Markdown, or CSL-JSON citations. Human relevance review is pending; later features are marked as planned.](docs/assets/paper-insights-workflow.png)
+![Paper Insights CLI workflow: preview arXiv metadata, approve the exact manifest or stop without corpus changes, store versioned observations and source snapshots, explicitly rebuild the SQLite FTS5 index, search local papers and passages, and export citations from a stored observation. Human relevance review is pending; unimplemented features are separated below.](docs/assets/paper-insights-workflow.png)
 
-The infographic shows the current CLI workflow and separates planned features in the footer. Human relevance review remains pending. The branching workflow is available as [Mermaid source](docs/assets/paper-insights-workflow.mmd).
+Follow the numbered steps across the top row, then from right to left along the second row. These are separate CLI operations: indexing requires an explicit rebuild, and a selected search result can be cited from its stored bibliographic observation. The diagram separates unimplemented features and the pending human relevance review. See the [editable Mermaid workflow](docs/assets/paper-insights-workflow.mmd) and [image prompt, fact inventory, and provenance](docs/assets/paper-insights-workflow.prompt.md).
 
 ## Project status
 
